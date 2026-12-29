@@ -1,5 +1,27 @@
 # Patch notes
 
+## v0.6.0
+
+_29 December 2026_
+
+**New**
+- Find the fault hides five kinds of faults: a broken wire, a missing wire, a wire on the wrong terminal, a burnt part, or a wrong part (NC instead of NO, 230 V instead of 24 V, a protection that is too small)
+- Select a wire to see its whole route, through ducts and cables, with the terminals named at both ends; wires can be selected straight in the scene
+- Double-clicking a `.mechatory` file opens the project in the Windows program
+- Settings, Updates, in the Windows program: see the version, look for a new one and start it from there; automatic updates can be turned off
+
+**Better**
+- Faults have their own tab on the right; the panel below keeps the log of what tripped
+- Hints ask questions instead of giving the answer; the exact measurements appear only in the report
+- A broken wire is easy to see, with its ends apart and the copper showing
+- Point at a part to read its label
+- If a new version does not start, the program says so and the old one opens again
+
+**Good to know**
+- A project opened by double click comes in as a copy: changes are saved in the program, not in the file
+- Not tried yet on a real phone or on Windows 10
+- The Windows program is still being tried by its author; there is no public download yet
+
 ## v0.5.0
 
 _29 December 2026_
