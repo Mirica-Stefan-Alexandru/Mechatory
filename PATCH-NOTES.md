@@ -1,5 +1,28 @@
 # Patch notes
 
+## v0.2.6
+
+_29 December 2026_
+
+**New**
+- A new start page: the last project in a wide box, with Plugins, SCADA and Projects below it, on a background drawn like a circuit board
+- Your projects pass one by one in the Projects box; a button stops them
+
+**Better**
+- New neutral colours in the whole app: white, greys and one petrol accent; the dark theme is a blue grey
+- In the workshop the floor has its own colour, and the background follows the theme
+- Find the fault: a missing wire can be pointed at by touching its two terminals, or picked from the list of the part, now on a laptop too
+- Find the fault: at the end the faulty wire or part pulses red, instead of the large rings
+
+**Fixed**
+- Pointing at a part with a missing wire answered that it was good; now it says the part is good and asks about its wires
+- Floor cables no longer pass through the machine, the foot of the operator stand or each other; they climb beside the machine to its terminal box
+
+**Good to know**
+- Not tried yet on a real phone or on Windows 10
+- With very many cables in a narrow panel, they still touch under it, where they come out
+- The short film still shows the old look
+
 ## v0.2.5
 
 _29 December 2026_
