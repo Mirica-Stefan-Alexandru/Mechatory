@@ -38,7 +38,7 @@ The links to TIA Portal and to the ESP32 board are written, but not yet tried on
 
 ## Versions
 
-What changed in each version is in the [patch notes](PATCH-NOTES.md) and on the Releases page. This repository holds pictures, notes and videos; the source code is not public.
+What changed in each version is in the [patch notes](PATCH-NOTES.md). A demo to download will come when the app is close to ready. This repository holds pictures, notes and videos; the source code is not public.
 
 ---
 
