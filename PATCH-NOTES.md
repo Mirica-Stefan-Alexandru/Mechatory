@@ -2,6 +2,8 @@
 
 ## v0.4.2
 
+_29 December 2026_
+
 **New**
 - The app has its name: Mechatory. The short film carries it too
 
@@ -9,6 +11,8 @@
 - Projects are saved as `.mechatory` files; the ones saved before still open
 
 ## v0.4.1
+
+_29 December 2026_
 
 **New**
 - The app has its own colours, everywhere: the screens, the 3D scene, the pictures
@@ -23,6 +27,8 @@
 
 ## v0.4.0
 
+_29 December 2026_
+
 **New**
 - Find the fault, on laptop: the app hides a fault and you look for it with the meter
 - Three levels: easy, medium, hard
@@ -34,3 +40,71 @@
 **Good to know**
 - On the winch, hiding a fault can take a while the first time
 - The phone version comes next
+
+## v0.3.0
+
+_28 December 2026_
+
+**New**
+- Meter: two probes, volts and ohms between any two terminals
+- Pumping station: two pumps, float switches, a tank, rain and seven faults
+- Star-delta starting, wired by the app, from 4 to 15 kW
+- Wire by wire test: what happens if each wire breaks
+- TwinLink: the link to TIA Portal through PLCSIM Advanced
+- Timer relays and float switches; the library now has 123 parts
+
+**Better**
+- "Why does it not start?" answers for the part you ask about
+- Less text on the projects page, and small buttons are easier to press on a phone
+
+**Fixed**
+- The operator stand had lost its leg
+- The ESP32 page stopped working for the pumping station
+- The 24 V supply stayed on without mains
+
+**Not tried on real equipment yet**
+- TwinLink with a real PLCSIM Advanced, the TIA Portal blocks, the ESP32 program
+
+## v0.2.1
+
+_26 December 2026, evening_
+
+**New**
+- "Why does it not start?": the app names the cause and offers the button that fixes it
+
+**Better**
+- A simpler start on a laptop: 34 buttons on screen instead of 70
+
+## v0.2.0
+
+_26 December 2026_
+
+**New**
+- Read a PDF schematic, then get the 3D panel and the parts list
+- Separate layouts for phone and laptop
+- An encrypted project file of its own, with or without a password
+- Exports: PDF dossier, Excel lists, DXF mounting plate, PLC tags
+
+## v0.1.1
+
+_26 December 2026, night_
+
+**New**
+- Projects save themselves
+- The usual circuits can be wired automatically
+- One search for everything
+- A short tour the first time you open the app
+
+**Better**
+- Matching terminals light up while you draw a wire
+
+## v0.1.0
+
+_25 December 2026_
+
+**New**
+- The first version: panel, operator stand and machine in 3D, wired by hand
+- Simulation of the three-phase circuit, the motors and the drive
+- A 40 kN winch, the first machine
+- The parts library and the cost of the panel
+- Starting code for TIA Portal and the ESP32, not tried on real equipment
