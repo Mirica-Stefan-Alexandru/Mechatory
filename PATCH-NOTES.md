@@ -1,5 +1,34 @@
 # Patch notes
 
+## v0.5.0
+
+_29 December 2026_
+
+**New**
+- A start page: your last project in a large panel, with plug-ins, SCADA and projects beside it
+- Inside a project, Home, the name and the state stay on top of every page; Workshop, Library, Data, Links and Cost are tabs
+- Settings: light, dark or system theme, animations on or off
+- Mechatory also runs as a Windows program: one file, no installer, no internet needed. It shows its version and updates itself
+- Find the fault works on the phone too: operate, measure, then pick the wire from a list
+
+**Better**
+- The 3D scene is lighter, most of all the winch: about a quarter less time per picture
+- On a weak computer the scene lowers its own detail until it runs smoothly, and restores it when it can
+- Uses far less power when nothing moves, and nothing is simulated while you are on the start page
+- Large installations are computed 25–40% faster, with the same results
+- The report of Find the fault stays on screen until you press Done
+- On the phone, Links and Cost are one touch away
+- Project pictures no longer have a background
+
+**Fixed**
+- On the phone, a finger placed beside a thin wire now finds it in Find the fault
+- Costs: the labour bar no longer runs over the text when the hourly price goes up
+
+**Good to know**
+- What says "coming soon" is not there yet: SCADA, the plug-in pages, accounts and part of the settings
+- Not tried yet on a real phone, on Windows 10 or with a weak graphics card
+- The Windows program is still being tried by its author; there is no public download yet
+
 ## v0.4.2
 
 _29 December 2026_
