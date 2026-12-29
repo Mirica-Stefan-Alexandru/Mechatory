@@ -1,6 +1,6 @@
 # Patch notes
 
-## v0.6.0
+## v0.2.5
 
 _29 December 2026_
 
@@ -21,8 +21,9 @@ _29 December 2026_
 - A project opened by double click comes in as a copy: changes are saved in the program, not in the file
 - Not tried yet on a real phone or on Windows 10
 - The Windows program is still being tried by its author; there is no public download yet
+- The version numbers were redone: this version was called 0.6.0 for a few minutes
 
-## v0.5.0
+## v0.2.4
 
 _29 December 2026_
 
@@ -51,7 +52,7 @@ _29 December 2026_
 - Not tried yet on a real phone, on Windows 10 or with a weak graphics card
 - The Windows program is still being tried by its author; there is no public download yet
 
-## v0.4.2
+## v0.2.3
 
 _29 December 2026_
 
@@ -61,7 +62,7 @@ _29 December 2026_
 **Better**
 - Projects are saved as `.mechatory` files; the ones saved before still open
 
-## v0.4.1
+## v0.2.2
 
 _29 December 2026_
 
@@ -76,7 +77,7 @@ _29 December 2026_
 - Prices in the parts library no longer break into three lines
 - On the ESP32 page, a chart title could not be seen in the dark theme
 
-## v0.4.0
+## v0.2.1
 
 _29 December 2026_
 
@@ -92,7 +93,7 @@ _29 December 2026_
 - On the winch, hiding a fault can take a while the first time
 - The phone version comes next
 
-## v0.3.0
+## v0.2.0
 
 _28 December 2026_
 
@@ -116,7 +117,7 @@ _28 December 2026_
 **Not tried on real equipment yet**
 - TwinLink with a real PLCSIM Advanced, the TIA Portal blocks, the ESP32 program
 
-## v0.2.1
+## v0.1.3
 
 _26 December 2026, evening_
 
@@ -126,7 +127,7 @@ _26 December 2026, evening_
 **Better**
 - A simpler start on a laptop: 34 buttons on screen instead of 70
 
-## v0.2.0
+## v0.1.2
 
 _26 December 2026_
 
