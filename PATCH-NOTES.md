@@ -1,6 +1,6 @@
 # Patch notes
 
-## v0.2.7.2
+## v0.2.8
 
 _30 December 2026_
 
