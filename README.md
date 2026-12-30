@@ -4,9 +4,24 @@ Build an electrical panel in 3D, wire it, switch it on and see what happens, bef
 
 [![Mechatory, the short film](images/film.jpg)](videos/mechatory-film.mp4)
 
-> Early draft. The app runs in the browser, on a laptop or a phone. Its interface is in Romanian for now; English is planned.
+> Early draft, made for the PC. The interface is in Romanian for now; English is planned.
 
 ![A mooring winch with its control panel and operator stand](images/winch.jpg)
+
+## What is new
+
+Version 0.2.9, 30 December 2026:
+
+- **Wrong wiring breaks the part.** Put 230 V on a 24 V coil and it burns out, or the contactor stays welded. The app says which part, why, and offers to replace it.
+- **Mistakes cost.** Broken parts and their replacements go on the bill. Prices show, with a sign and a colour, which come from a shop and which are approximate.
+- **Suggestions that do the work.** On the Cost page a button adds or changes the parts, wires included, with a way back. What cannot be done by itself says why.
+- **A motor without earth** gives a warning, with a button that begins the missing wire.
+
+![A contactor welded by a wrong connection, and the reason](images/burnt.jpg)
+
+![The Cost page: what is certain, what is approximate, what was broken](images/cost.jpg)
+
+Everything else that changed is in the [patch notes](PATCH-NOTES.md).
 
 ## What you can do
 
@@ -17,6 +32,8 @@ Build an electrical panel in 3D, wire it, switch it on and see what happens, bef
 - **Measure** between any two terminals, in volts or ohms
 - **Read** a PDF schematic and turn it into a 3D panel with a parts list
 - **See the cost** and what could be improved
+
+![The start page: the last project, the plugins and the other projects](images/start.jpg)
 
 ![The parts library: every part has its 3D model, price and data](images/library.jpg)
 
@@ -30,15 +47,15 @@ The app hides a fault and tells you only what an operator would say. You press b
 
 ## Not only winches
 
-Every branch of automation is a separate plugin. Winches, motors and pumps are in; conveyors are next.
+Every branch of automation is a separate plugin, which you can try step by step before you take it. Winches, pumps, motors and Siemens S7 are in; conveyors are next.
+
+![The plugins page](images/plugins.jpg)
 
 ![A pumping station with two pumps and a tank](images/station.jpg)
 
-<p align="center"><img src="images/phone.jpg" width="280" alt="The pumping station on a phone"></p>
-
 ## What has not been proven yet
 
-The links to TIA Portal and to the ESP32 board are written, but not yet tried on real equipment. Some prices are estimates.
+The links to TIA Portal and to the ESP32 board are written, but not yet tried on real equipment. How much a part stands before it breaks is chosen by us, not measured. Some prices are estimates.
 
 ## Versions
 

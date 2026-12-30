@@ -1,5 +1,40 @@
 # Patch notes
 
+## v0.2.9
+
+_30 December 2026_
+
+Wrong wiring now breaks the part: the app names the cause, and the replacement goes on the bill. Every suggestion on the Cost page has a button that does it, and prices show, with a sign and a colour, which come from a shop and which are approximate.
+
+### New
+
+- **Wrong wiring breaks the part.** A 24 V coil on 230 V burns out, or the contactor stays welded and the motor will not stop. The same goes for power supplies, PLCs, modules, sensors, lamps, safety relays and drives that get more volts than they stand.
+- **What burned, why, and a Replace button.** "Why?" opens by itself and names the cause; the part turns black in the scene. The project remembers what was broken.
+- **A motor without PE** gives a warning when it starts; a button begins the missing wire.
+- **Cost:** every suggestion now has a button that does it, parts and wires included, with its price and a way back
+- **Cost:** prices show what they rest on (shop price, approximate, replacement, broken, no price), with a sign and a calm colour
+- **Cost:** broken parts and their replacements are listed and counted in the total, also in the exported lists
+- **Workshop:** a wire that is too thin, a wrong protection setting or a missing emergency stop shows up while you work, with the button that repairs it
+- Forces in kN or tonnes, chosen in Settings: live values, charts, winch size and the desk screen.
+
+### Better
+
+- "Why?" sees a short on 24 V: which supply, which wire, between which terminals; its button removes the wire.
+- "Why?" sees an overloaded supply: the current asked for and the rating.
+- "Why?" no longer suggests the mains for a 24 V PLC, sensor or lamp.
+- The panel test no longer ticks the supply when it gives 0.1 V.
+- A soft starter is suggested for each motor that has none; the starting current of a motor no longer counts as a wire that is too thin
+- The project trial names the part that would break and the reason.
+
+### Fixed
+
+- With the "New wire" sheet open, touching another terminal now moves the end of the wire there.
+- "Add a PLC" now lists PLCs, not relays.
+- Texts cut on a 1440 × 900 laptop.
+- The tour no longer skips a number and stays open when the window is resized.
+- The M key is now in the list of shortcuts.
+- The search and the outline of the chosen part no longer stay when another project opens.
+
 ## v0.2.8
 
 _30 December 2026_
