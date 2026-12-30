@@ -1,5 +1,24 @@
 # Patch notes
 
+## v0.2.7.2
+
+_30 December 2026_
+
+The Plug-ins page is new: each plug-in has a long box with its equipment sliding through, you can try it step by step before getting it, then switch it on and off. A plug-in now really brings its own parts.
+
+### New
+
+- New Plug-ins page: Winches, Pumps, Motors, Siemens S7, each with drawings made from the 3D models in the app
+- Try: a ready installation opens in the workshop, the app lights up what to press and waits until you did it; nothing is saved
+- Get, then an on/off switch: the parts of a plug-in that is off cannot be added, but finished projects always open and run
+- A preview window: what the plug-in contains and what you can do with it
+
+### Better
+
+- The PLC plug-in is now called "Siemens S7" everywhere
+- The electronic 24 V protection is now a basic part, so the 24 V supply circuit needs no plug-in
+- A ready circuit with parts from a plug-in says which one
+
 ## v0.2.7
 
 _30 December 2026_
