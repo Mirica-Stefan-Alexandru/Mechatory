@@ -10,13 +10,17 @@ Build an electrical panel in 3D, wire it, switch it on and see what happens, bef
 
 ## What you can do
 
-- **Build** panels, operator stands and machines from a library of 123 parts
+- **Build** panels, operator stands and machines from a library of 200 parts
 - **Wire** them freely, or let the app wire the usual circuits
 - **Switch on** and watch currents, voltages, motors and protections react
 - **Find out why** something does not start
 - **Measure** between any two terminals, in volts or ohms
 - **Read** a PDF schematic and turn it into a 3D panel with a parts list
 - **See the cost** and what could be improved
+
+![The parts library: every part has its 3D model, price and data](images/library.jpg)
+
+Small marks show which plugin a part comes from; the basic parts are always there.
 
 ## Find the fault
 

@@ -1,5 +1,58 @@
 # Patch notes
 
+## v0.2.7
+
+_30 December 2026_
+
+The library grew from 123 to 200 parts, and every part now knows where it comes from: it is either basic, so always in the app, or brought by a plugin. All pages outside a project share one header, and the sliding pictures move more calmly.
+
+### New
+
+#### 77 new parts, 200 in total
+Each one has a 3D model at catalogue size, a price, technical data, its inner circuit and practical advice: how to choose it, what fails, how to test it. 19 kinds of parts are completely new.
+- **Protection:** RCBO, 300 mA residual current device, 63 A isolator, 160 A NH fuse switch, 160 A main breaker, rotary motor breakers up to 65 A
+- **Switching:** 38, 50 and 95 A contactors, a contactor and relays with a 230 V coil, a Siemens contactor, Schneider and Finder time relays
+- **Drives:** 1.5, 5.5 and 18.5 kW frequency drives, 5.5 and 15 kW soft starters
+- **PLC and network:** CPU 1515-2 PN, 1212C and 1215C, narrow input and output modules, a fast analogue module, switches with 5 and 8 ports
+- **Supplies and distribution:** Siemens and Mean Well supplies, a 100 VA transformer, 160 and 250 A distribution blocks
+- **Operator stand:** black and yellow buttons, a black mushroom button, emergency stop with key, key and long-handle selectors, white and blue lamps, a buzzer
+- **Inside the cabinet:** heater, thermostats for heating and for a fan, lamp, socket
+- **In the field:** M8, M12 and M30 inductive sensors, capacitive, photoelectric, fork and ultrasonic sensors, door switch, foot switch, pressure switch, plunger and lever limit switches, air and water valves, horn, beacon
+
+#### The new parts work in the simulation, they are not just drawings
+- The thermostat switches the cabinet heater on and off
+- The door switch cuts the 24 V when the door opens: horn, beacon, buzzer and valve lose their supply
+- The contactor with a 230 V coil pulls in only at its own voltage
+- The new sensors put out 24 V, so they wire straight to a PLC input
+- Thermostat, pressure switch and door are operated by hand, from the details of the part
+
+#### Every part shows which plugin it comes from
+Basic parts are always in the app. Larger or more special ones come from plugins and carry a small mark in the corner of the picture, a drum, a pump, a motor or a PLC, both in the Library and in the Add list. The part's sheet says it in words too.
+- **Basic, 118 parts:** everything a direct start up to 4 kW needs, with its cabinet, buttons, lamps and sensors
+- **Motors, 50 parts:** motors and drives from 5.5 kW up, large contactors and protections, auxiliary contacts, soft starters, the star-delta relay
+- **PLCs, 19 parts:** S7-1200, S7-1500, their modules, operator panels, network switches
+- **Winches, 8 parts:** the winch, the hydraulic unit, joystick, load pin, encoder, braking resistor
+- **Pumps, 5 parts:** the pump, its fittings, float switch, pressure switch, water valve
+
+#### A "where from" filter in the Library
+Pick a plugin to see only its parts, or pick the basic ones. It works together with category, maker and search.
+
+### Better
+
+#### One header on every page outside a project
+Home, Plugins, SCADA, Projects, Settings and the schematic page have the same buttons, in the same place, with the same look. A line marks the open page.
+
+#### The projects on the start page move more calmly
+- A picture stays for 8 seconds instead of 5, and slides more slowly
+- The pause button is gone: the pictures always move by themselves
+- With animations turned off in Settings, two small arrows appear on a laptop and you turn the pages yourself
+
+### Fixed
+
+- In the Add list, on a laptop, parts lost their pictures after a search
+- The time relay showed "NaN ms" on its sheet
+- On small drives the power rating was hidden under the operator panel
+
 ## v0.2.6
 
 _29 December 2026_
